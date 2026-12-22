@@ -1,0 +1,2010 @@
+{
+  "schemaVersion": 1,
+  "user": "Vishnu-Varadhan-M",
+  "retrievedAt": "2026-12-22T18:34:25.279Z",
+  "period": {
+    "from": "2025-12-22",
+    "to": "2026-12-22"
+  },
+  "activity": {
+    "totalContributions": 23,
+    "activeDays": 3,
+    "totalCommitContributions": 20,
+    "totalPullRequestContributions": 0,
+    "totalIssueContributions": 0,
+    "currentStreak": 1,
+    "longestStreak": 1,
+    "currentStreakDates": [
+      "2026-12-22"
+    ],
+    "longestStreakDates": [
+      "2026-12-22"
+    ],
+    "days": [
+      {
+        "contributionCount": 0,
+        "date": "2025-12-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2025-12-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-01-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-02-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-03-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-04-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-05-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-06-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-07-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-08-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 3,
+        "date": "2026-09-29",
+        "contributionLevel": "FOURTH_QUARTILE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-09-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-10-31",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-17",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-22",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-23",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-24",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-25",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-26",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-27",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-28",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-29",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-11-30",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-01",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-02",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-03",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-04",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-05",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-06",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-07",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-08",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-09",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-10",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-11",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-12",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-13",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-14",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-15",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-16",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 3,
+        "date": "2026-12-17",
+        "contributionLevel": "FOURTH_QUARTILE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-18",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-19",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-20",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-21",
+        "contributionLevel": "NONE"
+      },
+      {
+        "contributionCount": 17,
+        "date": "2026-12-22",
+        "contributionLevel": "FOURTH_QUARTILE"
+      }
+    ]
+  },
+  "repositories": {
+    "publicCount": 18,
+    "stars": 1,
+    "list": [
+      {
+        "name": "Vishnu-Varadhan-M",
+        "description": "AI/ML Engineer building practical solutions across GenAI, Computer Vision, Data and Software Engineering.",
+        "url": "https://github.com/Vishnu-Varadhan-M/Vishnu-Varadhan-M",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "EMAIL-SPAM-AND-HAM-CLASSIFIER",
+        "description": "Advanced AI-Powered Email Security, Intelligent Threat Detection, Machine Learning & Digital Communication Safety Platform",
+        "url": "https://github.com/Vishnu-Varadhan-M/EMAIL-SPAM-AND-HAM-CLASSIFIER",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "ROADVIGIL",
+        "description": "AI-powered real-time driver monitoring for drowsiness, distraction, and road-safety risk detection.",
+        "url": "https://github.com/Vishnu-Varadhan-M/ROADVIGIL",
+        "stars": 1,
+        "isFork": false
+      },
+      {
+        "name": "gradtwin2",
+        "description": "a desc ",
+        "url": "https://github.com/Vishnu-Varadhan-M/gradtwin2",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "GRADTWIN-",
+        "description": "A DESC ",
+        "url": "https://github.com/Vishnu-Varadhan-M/GRADTWIN-",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "docs",
+        "description": "",
+        "url": "https://github.com/Vishnu-Varadhan-M/docs",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "astro-supabase-starter",
+        "description": "",
+        "url": "https://github.com/Vishnu-Varadhan-M/astro-supabase-starter",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "CODSOFT-task-no2",
+        "description": "Email Template",
+        "url": "https://github.com/Vishnu-Varadhan-M/CODSOFT-task-no2",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "CODSOFT-task-no4",
+        "description": "e-commerce website",
+        "url": "https://github.com/Vishnu-Varadhan-M/CODSOFT-task-no4",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "CODSOFT-task-no3",
+        "description": "Restaurent menu",
+        "url": "https://github.com/Vishnu-Varadhan-M/CODSOFT-task-no3",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "CODSOFT-TASK1",
+        "description": "Mobile App signup Flow",
+        "url": "https://github.com/Vishnu-Varadhan-M/CODSOFT-TASK1",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "-PRODIGY_TrackCode_TaskNumber-.5",
+        "description": "Develop a packet sniffer tool that captures and analyzes network packets. Display relevant information such as source and destination IP addresses, protocols, and payload data. Ensure the ethical use of the tool for educational purposes.",
+        "url": "https://github.com/Vishnu-Varadhan-M/-PRODIGY_TrackCode_TaskNumber-.5",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "-PRODIGY_TrackCode_TaskNumber-.4",
+        "description": "Create a basic keylogger program that records and logs keystrokes. Focus on logging the keys pressed and saving them to a file. Note: Ethical considerations and permissions are crucial for projects involving keyloggers.",
+        "url": "https://github.com/Vishnu-Varadhan-M/-PRODIGY_TrackCode_TaskNumber-.4",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "-PRODIGY_TrackCode_TaskNumber-.3",
+        "description": "Build a tool that assesses the strength of a password based on criteria such as length, presence of uppercase and lowercase letters, numbers, and special characters. Provide feedback to users on the password's strength.",
+        "url": "https://github.com/Vishnu-Varadhan-M/-PRODIGY_TrackCode_TaskNumber-.3",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "-PRODIGY_TrackCode_TaskNumber-.1",
+        "description": "Create a Python program that can encrypt and decrypt text using the Caesar Cipher algorithm. Allow users to input a message and a shift value to perform encryption and decryption.",
+        "url": "https://github.com/Vishnu-Varadhan-M/-PRODIGY_TrackCode_TaskNumber-.1",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "-PRODIGY_TrackCode_TaskNumber-.2",
+        "description": "Develop a simple image encryption tool using pixel manipulation. You can perform operations like swapping pixel values or applying a basic mathematical operation to each pixel. Allow users to encrypt and decrypt images.",
+        "url": "https://github.com/Vishnu-Varadhan-M/-PRODIGY_TrackCode_TaskNumber-.2",
+        "stars": 0,
+        "isFork": false
+      },
+      {
+        "name": "responsive-ecommerce-website-sneakers",
+        "description": "Responsive Ecommerce Website Using HTML CSS JavaScript",
+        "url": "https://github.com/Vishnu-Varadhan-M/responsive-ecommerce-website-sneakers",
+        "stars": 0,
+        "isFork": true
+      },
+      {
+        "name": "environmental-sustainable-management",
+        "description": "",
+        "url": "https://github.com/Vishnu-Varadhan-M/environmental-sustainable-management",
+        "stars": 0,
+        "isFork": false
+      }
+    ]
+  },
+  "languages": {
+    "bytes": {
+      "Go": 23308,
+      "TypeScript": 574465,
+      "HTML": 4811,
+      "CSS": 2197,
+      "Python": 9847,
+      "MDX": 30293,
+      "Astro": 6649,
+      "JavaScript": 152
+    },
+    "colors": {
+      "Go": "#00ADD8",
+      "TypeScript": "#3178c6",
+      "HTML": "#e34c26",
+      "CSS": "#663399",
+      "Python": "#3572A5",
+      "MDX": "#fcb32c",
+      "Astro": "#ff5a03",
+      "JavaScript": "#f1e05a"
+    }
+  }
+}

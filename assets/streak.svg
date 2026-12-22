@@ -1,0 +1,1126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="330" viewBox="0 0 1440 330" role="img" aria-labelledby="title description">
+<title id="title">Real contribution streak path</title>
+<desc id="description">An animated contribution-square interface for VISHNUVARDHAN M. Contribution, repository, language, and account statistics are generated from the public GitHub API.</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1524"/><stop offset="1" stop-color="#080d19"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39d353"/><stop offset=".45" stop-color="#44d7e8"/><stop offset=".75" stop-color="#4b8cff"/><stop offset="1" stop-color="#9974ff"/></linearGradient>
+  <filter id="square-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="micro-grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#1d2b3c" stroke-opacity=".46" stroke-width=".7"/></pattern>
+  <style>
+    @media (prefers-color-scheme: light) {
+      .surface { fill: #f6f8fa !important; }
+      .surface-raised { fill: #ffffff !important; }
+      .ink { fill: #172033 !important; }
+      .subtle { fill: #526179 !important; }
+      .grid-line { stroke: #d7dee8 !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      animate, animateTransform { display: none; }
+    }
+  </style>
+</defs>
+<rect width="1440" height="330" rx="16" fill="#080d19" class="surface"/>
+<rect width="1440" height="330" rx="16" fill="url(#micro-grid)" opacity=".55"/>
+<rect x="1" y="1" width="1438" height="328" rx="15" fill="none" stroke="#1d2b3c" stroke-width="1.5"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <text x="28" y="34" fill="#44d7e8" font-size="12" letter-spacing="3">CONTRIBUTION SQUARE SYSTEM</text>
+  <text x="1412" y="34" text-anchor="end" fill="#8b9bb0" font-size="11">Vishnu-Varadhan-M / PUBLIC PROFILE</text>
+</g><text x="30" y="66" fill="#e6edf3" font-size="19" font-weight="700" letter-spacing="0" text-anchor="start" opacity="1" class="ink">STREAK BUILD / REAL ACTIVE-DAY SEQUENCES</text><text x="30" y="91" fill="#8b9bb0" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" opacity="1" class="ink">Current and longest streaks are calculated from GitHub calendar days; inactive days break a run.</text><g><title>2025-12-22 · 0 contributions</title>
+<rect x="56" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.00s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-23 · 0 contributions</title>
+<rect x="80" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.02s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-24 · 0 contributions</title>
+<rect x="104" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.04s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-25 · 0 contributions</title>
+<rect x="128" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.05s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-26 · 0 contributions</title>
+<rect x="152" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.07s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-27 · 0 contributions</title>
+<rect x="176" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.09s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-28 · 0 contributions</title>
+<rect x="200" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.11s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-29 · 0 contributions</title>
+<rect x="224" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.13s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-30 · 0 contributions</title>
+<rect x="248" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.14s" repeatCount="indefinite"/>
+</rect></g><g><title>2025-12-31 · 0 contributions</title>
+<rect x="272" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.16s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-01 · 0 contributions</title>
+<rect x="296" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.18s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-02 · 0 contributions</title>
+<rect x="320" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.20s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-03 · 0 contributions</title>
+<rect x="344" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.22s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-04 · 0 contributions</title>
+<rect x="368" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.23s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-05 · 0 contributions</title>
+<rect x="392" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.25s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-06 · 0 contributions</title>
+<rect x="416" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.27s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-07 · 0 contributions</title>
+<rect x="440" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.29s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-08 · 0 contributions</title>
+<rect x="464" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.31s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-09 · 0 contributions</title>
+<rect x="488" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.32s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-10 · 0 contributions</title>
+<rect x="512" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.34s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-11 · 0 contributions</title>
+<rect x="536" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.36s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-12 · 0 contributions</title>
+<rect x="560" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.38s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-13 · 0 contributions</title>
+<rect x="584" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.40s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-14 · 0 contributions</title>
+<rect x="608" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.41s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-15 · 0 contributions</title>
+<rect x="632" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.43s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-16 · 0 contributions</title>
+<rect x="656" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.45s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-17 · 0 contributions</title>
+<rect x="680" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.47s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-18 · 0 contributions</title>
+<rect x="704" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.49s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-19 · 0 contributions</title>
+<rect x="728" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.50s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-20 · 0 contributions</title>
+<rect x="752" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.52s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-21 · 0 contributions</title>
+<rect x="776" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.54s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-22 · 0 contributions</title>
+<rect x="800" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.56s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-23 · 0 contributions</title>
+<rect x="824" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.58s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-24 · 0 contributions</title>
+<rect x="848" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.59s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-25 · 0 contributions</title>
+<rect x="872" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.61s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-26 · 0 contributions</title>
+<rect x="896" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.63s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-27 · 0 contributions</title>
+<rect x="920" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.65s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-28 · 0 contributions</title>
+<rect x="944" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.67s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-29 · 0 contributions</title>
+<rect x="968" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.68s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-30 · 0 contributions</title>
+<rect x="992" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.70s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-01-31 · 0 contributions</title>
+<rect x="1016" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.72s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-01 · 0 contributions</title>
+<rect x="1040" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.74s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-02 · 0 contributions</title>
+<rect x="1064" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.76s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-03 · 0 contributions</title>
+<rect x="1088" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.77s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-04 · 0 contributions</title>
+<rect x="1112" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.79s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-05 · 0 contributions</title>
+<rect x="1136" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.81s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-06 · 0 contributions</title>
+<rect x="1160" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.83s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-07 · 0 contributions</title>
+<rect x="1184" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.85s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-08 · 0 contributions</title>
+<rect x="1208" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.86s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-09 · 0 contributions</title>
+<rect x="1232" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.88s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-10 · 0 contributions</title>
+<rect x="1256" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.90s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-11 · 0 contributions</title>
+<rect x="1280" y="119" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.92s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-12 · 0 contributions</title>
+<rect x="56" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.94s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-13 · 0 contributions</title>
+<rect x="80" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.95s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-14 · 0 contributions</title>
+<rect x="104" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.97s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-15 · 0 contributions</title>
+<rect x="128" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.99s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-16 · 0 contributions</title>
+<rect x="152" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.01s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-17 · 0 contributions</title>
+<rect x="176" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.03s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-18 · 0 contributions</title>
+<rect x="200" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.04s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-19 · 0 contributions</title>
+<rect x="224" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.06s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-20 · 0 contributions</title>
+<rect x="248" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.08s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-21 · 0 contributions</title>
+<rect x="272" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.10s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-22 · 0 contributions</title>
+<rect x="296" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.12s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-23 · 0 contributions</title>
+<rect x="320" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.13s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-24 · 0 contributions</title>
+<rect x="344" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.15s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-25 · 0 contributions</title>
+<rect x="368" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.17s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-26 · 0 contributions</title>
+<rect x="392" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.19s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-27 · 0 contributions</title>
+<rect x="416" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.21s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-02-28 · 0 contributions</title>
+<rect x="440" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.22s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-01 · 0 contributions</title>
+<rect x="464" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.24s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-02 · 0 contributions</title>
+<rect x="488" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.26s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-03 · 0 contributions</title>
+<rect x="512" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.28s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-04 · 0 contributions</title>
+<rect x="536" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.30s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-05 · 0 contributions</title>
+<rect x="560" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.31s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-06 · 0 contributions</title>
+<rect x="584" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.33s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-07 · 0 contributions</title>
+<rect x="608" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.35s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-08 · 0 contributions</title>
+<rect x="632" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.37s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-09 · 0 contributions</title>
+<rect x="656" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.39s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-10 · 0 contributions</title>
+<rect x="680" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.40s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-11 · 0 contributions</title>
+<rect x="704" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.42s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-12 · 0 contributions</title>
+<rect x="728" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.44s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-13 · 0 contributions</title>
+<rect x="752" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.46s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-14 · 0 contributions</title>
+<rect x="776" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.48s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-15 · 0 contributions</title>
+<rect x="800" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.49s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-16 · 0 contributions</title>
+<rect x="824" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.51s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-17 · 0 contributions</title>
+<rect x="848" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.53s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-18 · 0 contributions</title>
+<rect x="872" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.55s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-19 · 0 contributions</title>
+<rect x="896" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.57s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-20 · 0 contributions</title>
+<rect x="920" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.58s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-21 · 0 contributions</title>
+<rect x="944" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.60s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-22 · 0 contributions</title>
+<rect x="968" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.62s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-23 · 0 contributions</title>
+<rect x="992" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.64s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-24 · 0 contributions</title>
+<rect x="1016" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.66s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-25 · 0 contributions</title>
+<rect x="1040" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.67s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-26 · 0 contributions</title>
+<rect x="1064" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.69s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-27 · 0 contributions</title>
+<rect x="1088" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.71s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-28 · 0 contributions</title>
+<rect x="1112" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.73s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-29 · 0 contributions</title>
+<rect x="1136" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.75s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-30 · 0 contributions</title>
+<rect x="1160" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.76s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-03-31 · 0 contributions</title>
+<rect x="1184" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.78s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-01 · 0 contributions</title>
+<rect x="1208" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.80s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-02 · 0 contributions</title>
+<rect x="1232" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.82s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-03 · 0 contributions</title>
+<rect x="1256" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.84s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-04 · 0 contributions</title>
+<rect x="1280" y="139" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.85s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-05 · 0 contributions</title>
+<rect x="56" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.87s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-06 · 0 contributions</title>
+<rect x="80" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.89s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-07 · 0 contributions</title>
+<rect x="104" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.91s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-08 · 0 contributions</title>
+<rect x="128" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.93s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-09 · 0 contributions</title>
+<rect x="152" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.94s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-10 · 0 contributions</title>
+<rect x="176" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.96s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-11 · 0 contributions</title>
+<rect x="200" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.98s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-12 · 0 contributions</title>
+<rect x="224" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.00s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-13 · 0 contributions</title>
+<rect x="248" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.02s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-14 · 0 contributions</title>
+<rect x="272" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.03s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-15 · 0 contributions</title>
+<rect x="296" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.05s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-16 · 0 contributions</title>
+<rect x="320" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.07s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-17 · 0 contributions</title>
+<rect x="344" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.09s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-18 · 0 contributions</title>
+<rect x="368" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.11s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-19 · 0 contributions</title>
+<rect x="392" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.12s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-20 · 0 contributions</title>
+<rect x="416" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.14s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-21 · 0 contributions</title>
+<rect x="440" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.16s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-22 · 0 contributions</title>
+<rect x="464" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.18s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-23 · 0 contributions</title>
+<rect x="488" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.20s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-24 · 0 contributions</title>
+<rect x="512" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.21s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-25 · 0 contributions</title>
+<rect x="536" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.23s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-26 · 0 contributions</title>
+<rect x="560" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.25s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-27 · 0 contributions</title>
+<rect x="584" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.27s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-28 · 0 contributions</title>
+<rect x="608" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.29s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-29 · 0 contributions</title>
+<rect x="632" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.30s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-04-30 · 0 contributions</title>
+<rect x="656" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.32s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-01 · 0 contributions</title>
+<rect x="680" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.34s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-02 · 0 contributions</title>
+<rect x="704" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.36s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-03 · 0 contributions</title>
+<rect x="728" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.38s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-04 · 0 contributions</title>
+<rect x="752" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.39s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-05 · 0 contributions</title>
+<rect x="776" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.41s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-06 · 0 contributions</title>
+<rect x="800" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.43s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-07 · 0 contributions</title>
+<rect x="824" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.45s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-08 · 0 contributions</title>
+<rect x="848" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.47s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-09 · 0 contributions</title>
+<rect x="872" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.48s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-10 · 0 contributions</title>
+<rect x="896" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.50s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-11 · 0 contributions</title>
+<rect x="920" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.52s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-12 · 0 contributions</title>
+<rect x="944" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.54s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-13 · 0 contributions</title>
+<rect x="968" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.56s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-14 · 0 contributions</title>
+<rect x="992" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.57s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-15 · 0 contributions</title>
+<rect x="1016" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.59s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-16 · 0 contributions</title>
+<rect x="1040" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.61s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-17 · 0 contributions</title>
+<rect x="1064" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.63s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-18 · 0 contributions</title>
+<rect x="1088" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.65s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-19 · 0 contributions</title>
+<rect x="1112" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.66s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-20 · 0 contributions</title>
+<rect x="1136" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.68s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-21 · 0 contributions</title>
+<rect x="1160" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.70s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-22 · 0 contributions</title>
+<rect x="1184" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.72s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-23 · 0 contributions</title>
+<rect x="1208" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.74s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-24 · 0 contributions</title>
+<rect x="1232" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.75s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-25 · 0 contributions</title>
+<rect x="1256" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.77s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-26 · 0 contributions</title>
+<rect x="1280" y="159" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.79s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-27 · 0 contributions</title>
+<rect x="56" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.81s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-28 · 0 contributions</title>
+<rect x="80" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.83s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-29 · 0 contributions</title>
+<rect x="104" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.84s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-30 · 0 contributions</title>
+<rect x="128" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.86s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-05-31 · 0 contributions</title>
+<rect x="152" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.88s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-01 · 0 contributions</title>
+<rect x="176" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.90s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-02 · 0 contributions</title>
+<rect x="200" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.92s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-03 · 0 contributions</title>
+<rect x="224" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.93s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-04 · 0 contributions</title>
+<rect x="248" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.95s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-05 · 0 contributions</title>
+<rect x="272" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.97s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-06 · 0 contributions</title>
+<rect x="296" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.99s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-07 · 0 contributions</title>
+<rect x="320" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.01s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-08 · 0 contributions</title>
+<rect x="344" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.02s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-09 · 0 contributions</title>
+<rect x="368" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.04s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-10 · 0 contributions</title>
+<rect x="392" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.06s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-11 · 0 contributions</title>
+<rect x="416" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.08s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-12 · 0 contributions</title>
+<rect x="440" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.10s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-13 · 0 contributions</title>
+<rect x="464" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.11s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-14 · 0 contributions</title>
+<rect x="488" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.13s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-15 · 0 contributions</title>
+<rect x="512" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.15s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-16 · 0 contributions</title>
+<rect x="536" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.17s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-17 · 0 contributions</title>
+<rect x="560" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.19s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-18 · 0 contributions</title>
+<rect x="584" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.20s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-19 · 0 contributions</title>
+<rect x="608" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.22s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-20 · 0 contributions</title>
+<rect x="632" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.24s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-21 · 0 contributions</title>
+<rect x="656" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.26s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-22 · 0 contributions</title>
+<rect x="680" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.28s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-23 · 0 contributions</title>
+<rect x="704" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.29s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-24 · 0 contributions</title>
+<rect x="728" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.31s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-25 · 0 contributions</title>
+<rect x="752" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.33s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-26 · 0 contributions</title>
+<rect x="776" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.35s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-27 · 0 contributions</title>
+<rect x="800" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.37s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-28 · 0 contributions</title>
+<rect x="824" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.38s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-29 · 0 contributions</title>
+<rect x="848" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.40s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-06-30 · 0 contributions</title>
+<rect x="872" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.42s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-01 · 0 contributions</title>
+<rect x="896" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.44s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-02 · 0 contributions</title>
+<rect x="920" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.46s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-03 · 0 contributions</title>
+<rect x="944" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.47s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-04 · 0 contributions</title>
+<rect x="968" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.49s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-05 · 0 contributions</title>
+<rect x="992" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.51s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-06 · 0 contributions</title>
+<rect x="1016" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.53s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-07 · 0 contributions</title>
+<rect x="1040" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.55s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-08 · 0 contributions</title>
+<rect x="1064" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.56s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-09 · 0 contributions</title>
+<rect x="1088" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.58s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-10 · 0 contributions</title>
+<rect x="1112" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.60s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-11 · 0 contributions</title>
+<rect x="1136" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.62s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-12 · 0 contributions</title>
+<rect x="1160" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.64s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-13 · 0 contributions</title>
+<rect x="1184" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.65s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-14 · 0 contributions</title>
+<rect x="1208" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.67s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-15 · 0 contributions</title>
+<rect x="1232" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.69s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-16 · 0 contributions</title>
+<rect x="1256" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.71s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-17 · 0 contributions</title>
+<rect x="1280" y="179" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.73s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-18 · 0 contributions</title>
+<rect x="56" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.74s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-19 · 0 contributions</title>
+<rect x="80" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.76s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-20 · 0 contributions</title>
+<rect x="104" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.78s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-21 · 0 contributions</title>
+<rect x="128" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.80s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-22 · 0 contributions</title>
+<rect x="152" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.82s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-23 · 0 contributions</title>
+<rect x="176" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.83s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-24 · 0 contributions</title>
+<rect x="200" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.85s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-25 · 0 contributions</title>
+<rect x="224" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.87s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-26 · 0 contributions</title>
+<rect x="248" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.89s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-27 · 0 contributions</title>
+<rect x="272" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.91s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-28 · 0 contributions</title>
+<rect x="296" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.92s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-29 · 0 contributions</title>
+<rect x="320" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.94s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-30 · 0 contributions</title>
+<rect x="344" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.96s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-07-31 · 0 contributions</title>
+<rect x="368" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.98s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-01 · 0 contributions</title>
+<rect x="392" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.00s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-02 · 0 contributions</title>
+<rect x="416" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.01s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-03 · 0 contributions</title>
+<rect x="440" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.03s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-04 · 0 contributions</title>
+<rect x="464" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.05s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-05 · 0 contributions</title>
+<rect x="488" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.07s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-06 · 0 contributions</title>
+<rect x="512" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.09s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-07 · 0 contributions</title>
+<rect x="536" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.10s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-08 · 0 contributions</title>
+<rect x="560" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.12s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-09 · 0 contributions</title>
+<rect x="584" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.14s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-10 · 0 contributions</title>
+<rect x="608" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.16s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-11 · 0 contributions</title>
+<rect x="632" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.18s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-12 · 0 contributions</title>
+<rect x="656" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.19s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-13 · 0 contributions</title>
+<rect x="680" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.21s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-14 · 0 contributions</title>
+<rect x="704" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.23s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-15 · 0 contributions</title>
+<rect x="728" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.25s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-16 · 0 contributions</title>
+<rect x="752" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.27s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-17 · 0 contributions</title>
+<rect x="776" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.28s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-18 · 0 contributions</title>
+<rect x="800" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.30s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-19 · 0 contributions</title>
+<rect x="824" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.32s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-20 · 0 contributions</title>
+<rect x="848" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.34s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-21 · 0 contributions</title>
+<rect x="872" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.36s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-22 · 0 contributions</title>
+<rect x="896" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.37s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-23 · 0 contributions</title>
+<rect x="920" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.39s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-24 · 0 contributions</title>
+<rect x="944" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.41s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-25 · 0 contributions</title>
+<rect x="968" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.43s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-26 · 0 contributions</title>
+<rect x="992" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.45s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-27 · 0 contributions</title>
+<rect x="1016" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.46s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-28 · 0 contributions</title>
+<rect x="1040" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.48s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-29 · 0 contributions</title>
+<rect x="1064" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.50s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-30 · 0 contributions</title>
+<rect x="1088" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.52s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-08-31 · 0 contributions</title>
+<rect x="1112" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.54s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-01 · 0 contributions</title>
+<rect x="1136" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.55s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-02 · 0 contributions</title>
+<rect x="1160" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.57s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-03 · 0 contributions</title>
+<rect x="1184" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.59s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-04 · 0 contributions</title>
+<rect x="1208" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.61s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-05 · 0 contributions</title>
+<rect x="1232" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.63s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-06 · 0 contributions</title>
+<rect x="1256" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.64s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-07 · 0 contributions</title>
+<rect x="1280" y="199" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.66s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-08 · 0 contributions</title>
+<rect x="56" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.68s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-09 · 0 contributions</title>
+<rect x="80" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.70s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-10 · 0 contributions</title>
+<rect x="104" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.72s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-11 · 0 contributions</title>
+<rect x="128" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.73s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-12 · 0 contributions</title>
+<rect x="152" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.75s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-13 · 0 contributions</title>
+<rect x="176" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.77s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-14 · 0 contributions</title>
+<rect x="200" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.79s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-15 · 0 contributions</title>
+<rect x="224" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.81s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-16 · 0 contributions</title>
+<rect x="248" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.82s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-17 · 0 contributions</title>
+<rect x="272" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.84s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-18 · 0 contributions</title>
+<rect x="296" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.86s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-19 · 0 contributions</title>
+<rect x="320" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.88s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-20 · 0 contributions</title>
+<rect x="344" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.90s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-21 · 0 contributions</title>
+<rect x="368" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.91s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-22 · 0 contributions</title>
+<rect x="392" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.93s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-23 · 0 contributions</title>
+<rect x="416" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.95s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-24 · 0 contributions</title>
+<rect x="440" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.97s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-25 · 0 contributions</title>
+<rect x="464" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="1.99s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-26 · 0 contributions</title>
+<rect x="488" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.00s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-27 · 0 contributions</title>
+<rect x="512" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.02s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-28 · 0 contributions</title>
+<rect x="536" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.04s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-29 · 3 contributions</title>
+<rect x="560" y="219" width="17" height="13" rx="2" fill="#006d32" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.06s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-09-30 · 0 contributions</title>
+<rect x="584" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.08s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-01 · 0 contributions</title>
+<rect x="608" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.09s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-02 · 0 contributions</title>
+<rect x="632" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.11s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-03 · 0 contributions</title>
+<rect x="656" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.13s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-04 · 0 contributions</title>
+<rect x="680" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.15s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-05 · 0 contributions</title>
+<rect x="704" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.17s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-06 · 0 contributions</title>
+<rect x="728" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.18s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-07 · 0 contributions</title>
+<rect x="752" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.20s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-08 · 0 contributions</title>
+<rect x="776" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.22s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-09 · 0 contributions</title>
+<rect x="800" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.24s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-10 · 0 contributions</title>
+<rect x="824" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.26s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-11 · 0 contributions</title>
+<rect x="848" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.27s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-12 · 0 contributions</title>
+<rect x="872" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.29s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-13 · 0 contributions</title>
+<rect x="896" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.31s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-14 · 0 contributions</title>
+<rect x="920" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.33s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-15 · 0 contributions</title>
+<rect x="944" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.35s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-16 · 0 contributions</title>
+<rect x="968" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.36s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-17 · 0 contributions</title>
+<rect x="992" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.38s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-18 · 0 contributions</title>
+<rect x="1016" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.40s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-19 · 0 contributions</title>
+<rect x="1040" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.42s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-20 · 0 contributions</title>
+<rect x="1064" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.44s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-21 · 0 contributions</title>
+<rect x="1088" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.45s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-22 · 0 contributions</title>
+<rect x="1112" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.47s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-23 · 0 contributions</title>
+<rect x="1136" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.49s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-24 · 0 contributions</title>
+<rect x="1160" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.51s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-25 · 0 contributions</title>
+<rect x="1184" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.53s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-26 · 0 contributions</title>
+<rect x="1208" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.54s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-27 · 0 contributions</title>
+<rect x="1232" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.56s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-28 · 0 contributions</title>
+<rect x="1256" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.58s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-29 · 0 contributions</title>
+<rect x="1280" y="219" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.60s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-30 · 0 contributions</title>
+<rect x="56" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.62s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-10-31 · 0 contributions</title>
+<rect x="80" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.63s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-01 · 0 contributions</title>
+<rect x="104" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.65s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-02 · 0 contributions</title>
+<rect x="128" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.67s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-03 · 0 contributions</title>
+<rect x="152" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.69s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-04 · 0 contributions</title>
+<rect x="176" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.71s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-05 · 0 contributions</title>
+<rect x="200" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.72s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-06 · 0 contributions</title>
+<rect x="224" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.74s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-07 · 0 contributions</title>
+<rect x="248" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.76s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-08 · 0 contributions</title>
+<rect x="272" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.78s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-09 · 0 contributions</title>
+<rect x="296" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.80s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-10 · 0 contributions</title>
+<rect x="320" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.81s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-11 · 0 contributions</title>
+<rect x="344" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.83s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-12 · 0 contributions</title>
+<rect x="368" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.85s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-13 · 0 contributions</title>
+<rect x="392" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.87s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-14 · 0 contributions</title>
+<rect x="416" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.89s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-15 · 0 contributions</title>
+<rect x="440" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.90s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-16 · 0 contributions</title>
+<rect x="464" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.92s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-17 · 0 contributions</title>
+<rect x="488" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.94s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-18 · 0 contributions</title>
+<rect x="512" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.96s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-19 · 0 contributions</title>
+<rect x="536" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.98s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-20 · 0 contributions</title>
+<rect x="560" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="2.99s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-21 · 0 contributions</title>
+<rect x="584" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.01s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-22 · 0 contributions</title>
+<rect x="608" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.03s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-23 · 0 contributions</title>
+<rect x="632" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.05s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-24 · 0 contributions</title>
+<rect x="656" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.07s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-25 · 0 contributions</title>
+<rect x="680" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.08s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-26 · 0 contributions</title>
+<rect x="704" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.10s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-27 · 0 contributions</title>
+<rect x="728" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.12s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-28 · 0 contributions</title>
+<rect x="752" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.14s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-29 · 0 contributions</title>
+<rect x="776" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.16s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-11-30 · 0 contributions</title>
+<rect x="800" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.17s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-01 · 0 contributions</title>
+<rect x="824" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.19s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-02 · 0 contributions</title>
+<rect x="848" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.21s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-03 · 0 contributions</title>
+<rect x="872" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.23s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-04 · 0 contributions</title>
+<rect x="896" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.25s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-05 · 0 contributions</title>
+<rect x="920" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.26s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-06 · 0 contributions</title>
+<rect x="944" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.28s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-07 · 0 contributions</title>
+<rect x="968" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.30s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-08 · 0 contributions</title>
+<rect x="992" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.32s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-09 · 0 contributions</title>
+<rect x="1016" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.34s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-10 · 0 contributions</title>
+<rect x="1040" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.35s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-11 · 0 contributions</title>
+<rect x="1064" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.37s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-12 · 0 contributions</title>
+<rect x="1088" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.39s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-13 · 0 contributions</title>
+<rect x="1112" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.41s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-14 · 0 contributions</title>
+<rect x="1136" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.43s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-15 · 0 contributions</title>
+<rect x="1160" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.44s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-16 · 0 contributions</title>
+<rect x="1184" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.46s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-17 · 3 contributions</title>
+<rect x="1208" y="239" width="17" height="13" rx="2" fill="#006d32" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.48s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-18 · 0 contributions</title>
+<rect x="1232" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.50s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-19 · 0 contributions</title>
+<rect x="1256" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.52s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-20 · 0 contributions</title>
+<rect x="1280" y="239" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.53s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-21 · 0 contributions</title>
+<rect x="56" y="259" width="17" height="13" rx="2" fill="#121e30" stroke="none" stroke-width="0">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.55s" repeatCount="indefinite"/>
+</rect></g><g><title>2026-12-22 · 17 contributions · current streak · longest streak</title>
+<rect x="80" y="259" width="17" height="13" rx="2" fill="#39d353" stroke="#44d7e8" stroke-width="2">
+<animate attributeName="opacity" values=".65;1;.75;1" dur="5s" begin="0.57s" repeatCount="indefinite"/>
+</rect></g><text x="58" y="293" fill="#44d7e8" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start" opacity="1" class="ink">CURRENT STREAK  1 DAYS</text><text x="370" y="293" fill="#f6c85f" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start" opacity="1" class="ink">LONGEST IN WINDOW  1 DAYS</text><rect x="982" y="285" width="12" height="12" rx="2" fill="#030712" opacity=".72"/><rect x="980" y="282" width="12" height="12" rx="2" fill="#44d7e8" opacity="0"><animate attributeName="opacity" values="0;0.92;0.92;0.8;0.92" keyTimes="0;.18;.72;.88;1" dur="4s" begin="0.017s" repeatCount="indefinite"/></rect><path d="M982 283h8" stroke="#fff" stroke-opacity=".18" stroke-width="1"/><text x="1000" y="293" fill="#8b9bb0" font-size="10" font-weight="500" letter-spacing="0" text-anchor="start" opacity="1" class="ink">CURRENT</text><rect x="1102" y="285" width="12" height="12" rx="2" fill="#030712" opacity=".72"/><rect x="1100" y="282" width="12" height="12" rx="2" fill="#f6c85f" opacity="0"><animate attributeName="opacity" values="0;0.92;0.92;0.8;0.92" keyTimes="0;.18;.72;.88;1" dur="4s" begin="0.034s" repeatCount="indefinite"/></rect><path d="M1102 283h8" stroke="#fff" stroke-opacity=".18" stroke-width="1"/><text x="1120" y="293" fill="#8b9bb0" font-size="10" font-weight="500" letter-spacing="0" text-anchor="start" opacity="1" class="ink">LONGEST</text></svg>

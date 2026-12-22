@@ -1,0 +1,14 @@
+{
+  "name": "vishnu-contribution-square-profile",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Animated contribution-square GitHub profile generated from real GitHub data.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "test": "node --test"
+  }
+}
