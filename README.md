@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile-header.png" width="100%" alt="Vishnuvaradhan M - AI and Machine Learning Engineer"/>
+  <img src="profile-hero.svg" width="100%" alt="Animated neon 3D AI scene for Vishnuvaradhan M"/>
   <a href="https://readme-typing-svg.demolab.com">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=00F5FF&center=true&vCenter=true&width=760&lines=AI+%26+Machine+Learning+Engineer;GenAI+%7C+Computer+Vision+%7C+Data+Science;Building+intelligent+systems+from+data+to+impact" alt="Animated role and focus areas"/>
   </a>
