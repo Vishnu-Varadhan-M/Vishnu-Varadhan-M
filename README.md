@@ -1,13 +1,27 @@
 <div align="center">
   <img src="profile-header.png" width="100%" alt="Vishnuvaradhan M - AI and Machine Learning Engineer"/>
-  <p><b>AI &amp; Machine Learning Engineer</b> · GenAI · Computer Vision · Data Science</p>
-  <p><i>Building intelligent systems from data to models to real-world impact.</i></p>
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=00F5FF&center=true&vCenter=true&width=760&lines=AI+%26+Machine+Learning+Engineer;GenAI+%7C+Computer+Vision+%7C+Data+Science;Building+intelligent+systems+from+data+to+impact" alt="Animated role and focus areas"/>
+  </a>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=Vishnu-Varadhan-M&style=for-the-badge&color=7C3AED&label=PROFILE+VISITS" alt="Profile visits"/>
+    <img src="https://img.shields.io/github/followers/Vishnu-Varadhan-M?style=for-the-badge&color=00C2FF&labelColor=111827&logo=github" alt="GitHub followers"/>
+    <img src="https://img.shields.io/github/stars/Vishnu-Varadhan-M?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=F0ABFC&labelColor=111827&logo=github" alt="GitHub stars"/>
+  </p>
   <p>
     <a href="https://www.linkedin.com/in/vishnumvaradhan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="https://github.com/Vishnu-Varadhan-M"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
     <a href="https://v0-3-d-portfolio-website-bice-iota.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
     <a href="mailto:varadhanvishnu613@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   </p>
+</div>
+
+<div align="center">
+
+### 🏆 GitHub Achievement Wall
+
+<img src="https://github-profile-trophy.vercel.app/?username=Vishnu-Varadhan-M&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies"/>
+
 </div>
 
 <table>
@@ -53,36 +67,33 @@
   </tr>
 </table>
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center">🚀 Featured Projects · Select a card to explore</h2>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧾 FluxCartel X</h3>
-      <p><b>Smart QR Billing &amp; POS</b></p>
-      <p>Billing, inventory, payment integration, RFM analytics, and ML-powered sales forecasting.</p>
-      <p><i>Portfolio project; no public repository link is currently available.</i></p>
+      <a href="https://github.com/Vishnu-Varadhan-M/EMAIL-SPAM-AND-HAM-CLASSIFIER">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vishnu-Varadhan-M&repo=EMAIL-SPAM-AND-HAM-CLASSIFIER&theme=tokyonight&hide_border=true&title_color=00F5FF&icon_color=F0ABFC" alt="Email Spam and Ham Classifier repository card"/>
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 EcoSketchGAN</h3>
-      <p><b>Generative AI &amp; Computer Vision</b></p>
-      <p>Gesture-driven poster generation using MediaPipe, OpenCV, and GAN workflows.</p>
-      <p><i>Portfolio project; no public repository link is currently available.</i></p>
+      <a href="https://github.com/Vishnu-Varadhan-M/ROADVIGIL">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vishnu-Varadhan-M&repo=ROADVIGIL&theme=tokyonight&hide_border=true&title_color=00F5FF&icon_color=F0ABFC" alt="RoadVigil repository card"/>
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📧 <a href="https://github.com/Vishnu-Varadhan-M/EMAIL-SPAM-AND-HAM-CLASSIFIER">Email Spam &amp; Ham Classifier</a></h3>
-      <p><b>NLP &amp; Email Security</b></p>
-      <p>Public full-stack project with five supervised classifiers, NLP analysis, and threat detection.</p>
+      <h3>🧾 FluxCartel X</h3>
+      <p><b>Smart QR Billing &amp; POS</b> · Billing, inventory, payment integration, customer analytics, and ML sales forecasting.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚘 <a href="https://github.com/Vishnu-Varadhan-M/ROADVIGIL">RoadVigil / DriveGuard AI</a></h3>
-      <p><b>Computer Vision &amp; Road Safety</b></p>
-      <p>Real-time driver monitoring for drowsiness and distraction, risk scoring, and adaptive alerts.</p>
+      <h3>🎨 EcoSketchGAN</h3>
+      <p><b>Generative AI &amp; Computer Vision</b> · Gesture-driven poster generation using MediaPipe, OpenCV, and GAN workflows.</p>
     </td>
   </tr>
 </table>
+<p align="center"><i>FluxCartel X and EcoSketchGAN are portfolio projects; their public repository links are not currently available.</i></p>
 
 <table>
   <tr>
@@ -115,15 +126,21 @@
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishnu-Varadhan-M&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most-used public repository languages"/>
   <br/>
   <img width="70%" src="https://streak-stats.demolab.com?user=Vishnu-Varadhan-M&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <br/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vishnu-Varadhan-M&bg_color=0d1117&color=00f5ff&line=a855f7&point=f0abfc&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
 </div>
 
-<h3 align="center">🐍 Contribution Snake</h3>
+<h3 align="center">🐍 Neon Contribution Serpent</h3>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vishnu-Varadhan-M/Vishnu-Varadhan-M/output/github-snake-dark.svg"/>
-    <img alt="Animated snake following my GitHub contribution graph" src="https://raw.githubusercontent.com/Vishnu-Varadhan-M/Vishnu-Varadhan-M/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vishnu-Varadhan-M/Vishnu-Varadhan-M/output/github-snake-neon.svg"/>
+    <img alt="Animated neon snake following my GitHub contribution graph" src="https://raw.githubusercontent.com/Vishnu-Varadhan-M/Vishnu-Varadhan-M/output/github-snake-rainbow.svg"/>
   </picture>
+  <br/>
+  <a href="https://github.com/Vishnu-Varadhan-M/Vishnu-Varadhan-M/actions/workflows/contribution-snake.yml">
+    <img src="https://img.shields.io/badge/SNAKE-DAILY%20QUEST%20REFRESH-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white" alt="Contribution snake refreshes daily"/>
+  </a>
 </div>
 
 <table>
