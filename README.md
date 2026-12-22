@@ -1,3 +1,11 @@
+<div align="center">
+  <img
+    src="assets/profile-banner.png"
+    width="100%"
+    alt="Vishnuvaradhan M - AI ML Engineer"
+  />
+</div>
+
 # 🌌 VISHNUVARDHAN M
 ### AI & MACHINE LEARNING ENGINEER | GENAI | COMPUTER VISION | DATA SCIENCE
 
