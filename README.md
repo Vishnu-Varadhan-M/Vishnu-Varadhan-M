@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="assets/profile-banner.png"
+    src="profile-banner.png"
     width="100%"
     alt="Vishnuvaradhan M - AI ML Engineer"
   />
@@ -10,9 +10,6 @@
 ### AI & MACHINE LEARNING ENGINEER | GENAI | COMPUTER VISION | DATA SCIENCE
 
 <div align="center">
-
-<img src="assets/profile-banner.png" width="100%" alt="Vishnuvaradhan M - Futuristic AI Engineer Banner"/>
-
 ### ⚡ Turning curiosity into code, and ideas into intelligent solutions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mvishnuvaradhan)
