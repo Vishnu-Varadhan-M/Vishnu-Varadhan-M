@@ -1,228 +1,206 @@
+# 🌌 VISHNUVARDHAN M
+### AI & MACHINE LEARNING ENGINEER | GENAI | COMPUTER VISION | DATA SCIENCE
+
 <div align="center">
 
-# `VISHNUVARDHAN M`
+<img src="assets/profile-banner.png" width="100%" alt="Vishnuvaradhan M - Futuristic AI Engineer Banner"/>
 
-### AI / ML ENGINEER · GENAI · COMPUTER VISION · DATA
+### ⚡ Turning curiosity into code, and ideas into intelligent solutions.
 
-**Building intelligent systems from data → models → real-world impact.**
-
-<br>
-
-`AI/ML` &nbsp; `GenAI` &nbsp; `Computer Vision` &nbsp; `Data Science` &nbsp; `Software Engineering`
-
-<br>
-
-[ **LinkedIn** ](https://linkedin.com/in/vishnumvaradhan) ·
-[ **Portfolio** ](https://v0-3-d-portfolio-website-bice-iota.vercel.app/) ·
-[ **GitHub** ](https://github.com/Vishnu-Varadhan-M)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mvishnuvaradhan)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github)](https://github.com/Vishnu-Varadhan-M)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel)](https://v0-3-d-portfolio-website-bice-iota.vercel.app/)
 
 </div>
 
 ---
 
-## ⚡ ENGINEERING FOCUS
+## 👨‍💻 ABOUT ME
 
-<table>
-<tr>
-<td width="50%">
+> *"I don't just teach machines to learn; I build intelligent systems that turn possibilities into reality."*
 
-### 🧠 Intelligent Systems
+I'm an Artificial Intelligence and Data Science engineer passionate about Machine Learning, Deep Learning, Generative AI and Computer Vision.
 
-Machine Learning  
-Deep Learning  
-Generative AI  
-LLM Applications  
-Computer Vision  
-NLP
+I enjoy transforming complex problems into practical, scalable software solutions. From developing predictive models to creating real-time intelligent applications, my goal is to bridge the gap between research and real-world engineering.
 
-</td>
-<td width="50%">
+- 🎓 B.Tech Artificial Intelligence & Data Science
+- 🧠 IEEE-published researcher
+- 🚀 Machine Learning engineering experience
+- 🔬 Interested in intelligent automation and AI innovation
+- 🌍 Open to opportunities across India
 
-### ⚙️ Engineering
-
-Python  
-SQL  
-FastAPI / Flask  
-Streamlit  
-MongoDB / MySQL  
-Git / GitHub
-
-</td>
-</tr>
-</table>
+**My philosophy:** Learn deeply. Build intelligently. Innovate continuously.
 
 ---
 
-# 🚀 SELECTED SYSTEMS
+## 🚀 FEATURED PROJECTS
 
-<table>
-<tr>
+### 01. FluxCartel X — Smart QR Billing & POS
 
-<td width="33%" valign="top">
+**Payment Intelligence | IEEE Published**
 
-## 01 · FluxCartel
+An intelligent merchant platform combining billing, inventory, payment integration and machine-learning-powered sales forecasting.
 
-**Payment Intelligence**
+**Technologies:** Python · Flask · MySQL · ML Ensemble · Razorpay · UPI
 
-A simulated merchant-payment platform combining payment validation, billing and revenue forecasting.
+- Weighted ensemble forecasting using Gradient Boosting, Random Forest and Ridge.
+- Approximately 89% sales-prediction accuracy.
+- RFM-based customer churn scoring.
+- Real-time low-stock alerts and payment integration.
+- Tamil and English user interface.
 
-**Built with**
+### 02. EcoSketchGAN — AI Gesture-Based Poster Generator
 
-`Python` `Flask`  
-`SQLite` `Scikit-learn`  
-`XGBoost`
+**Generative AI | Computer Vision**
 
-**Highlights**
+An AI-powered creative application that combines hand-gesture recognition with GAN-based image generation.
 
-• Transaction processing  
-• Revenue forecasting  
-• Multiple ML models  
-• Data preprocessing & evaluation
+**Technologies:** Python · GAN · MediaPipe · OpenCV
 
-**→ Explore the repository**
+- Real-time hand-gesture recognition.
+- Gesture-controlled creative generation.
+- Multi-process pipeline.
+- Under 200 ms pipeline latency.
 
-</td>
+### 03. Email Spam & Ham Classifier
 
-<td width="33%" valign="top">
+**Natural Language Processing | Machine Learning**
 
-## 02 · RoadVigil
+An intelligent email classification application that identifies spam and legitimate messages.
 
-**Computer Vision**
+**Technologies:** Python · TF-IDF · Naive Bayes · Scikit-learn · Streamlit
 
-A driver-monitoring system designed around computer vision and drowsiness detection.
-
-**Built with**
-
-`Python` `OpenCV`  
-`Node.js`
-
-**Highlights**
-
-• Eye-movement monitoring  
-• Drowsiness alerts  
-• Security dashboard  
-• Real-time detection workflow
-
-**→ Explore the repository**
-
-</td>
-
-<td width="33%" valign="top">
-
-## 03 · Spam/Ham
-
-**NLP Classification**
-
-A lightweight machine-learning pipeline for automated spam detection.
-
-**Built with**
-
-`Python` `TF-IDF`  
-`Naive Bayes` `Flask`
-
-**Highlights**
-
-• Text preprocessing  
-• Feature extraction  
-• Classification  
-• Web prediction interface
-
-**→ Explore the repository**
-
-</td>
-
-</tr>
-</table>
+- Text preprocessing and feature extraction.
+- Classification using Naive Bayes.
+- 94%+ classification accuracy.
+- Trained and evaluated using 5,000+ emails.
+- Interactive Streamlit prediction dashboard.
 
 ---
 
-## 🛠️ TECHNOLOGY
+## 📊 ENGINEERING IMPACT
+
+<div align="center">
+
+| Achievement | Result |
+|:---|:---:|
+| Model prediction error reduction | **~18%** |
+| Data preparation time reduction | **40%** |
+| Sales forecasting accuracy | **~89%** |
+| NLP classification accuracy | **94%+** |
+| Gesture pipeline latency | **Under 200 ms** |
+
+</div>
+
+---
+
+## 🧠 TECHNOLOGY STACK
 
 ### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-`Python` · `SQL` · `Java` · `C++` · `JavaScript`
-
-### AI / Machine Learning
-
-`Scikit-learn` · `OpenCV` · `Deep Learning` · `NLP` · `GenAI`
+### AI / ML / Data Science
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
 ### Backend & Applications
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
 
-`FastAPI` · `Flask` · `Streamlit` · `React` · `Node.js`
-
-### Data
-
-`MySQL` · `MongoDB` · `SQLite`
-
-### Cloud & Tools
-
-`AWS` · `Azure` · `Git` · `GitHub` · `Jira` · `Postman`
-
----
-
-# 🔬 CURRENTLY EXPLORING
-
-<table>
-<tr>
-<td align="center">🤖<br><b>LLM Applications</b></td>
-<td align="center">🔎<br><b>RAG Systems</b></td>
-<td align="center">🧩<br><b>AI Agents</b></td>
-</tr>
-<tr>
-<td align="center">🗂️<br><b>Vector Databases</b></td>
-<td align="center">⚡<br><b>AI Automation</b></td>
-<td align="center">☁️<br><b>Cloud AI</b></td>
-</tr>
-</table>
+### Databases & Cloud
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ---
 
-# 📈 ENGINEERING MINDSET
+## 🍩 GITHUB LANGUAGE DISTRIBUTION
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishnu-Varadhan-M&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" alt="GitHub language distribution"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Vishnu-Varadhan-M&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Vishnu-Varadhan-M&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🏆 CERTIFICATIONS & ACHIEVEMENTS
+
+- Microsoft Azure Fundamentals — AZ-900
+- AWS Cloud Practitioner
+- IBM Business Intelligence Analyst
+- HackerRank SQL Advanced
+- NPTEL Elite
+- Innovatex 3.0 — 2025
+- Ethical Hacking Workshop — IIT Madras
+- NCICT Paper Presentation
+- IEEE Conference Publication — TQCEBT'26
+
+---
+
+## 🔭 CURRENTLY EXPLORING
+
+| Area | Learning Focus |
+|:---|:---|
+| 🤖 Generative AI | LLM applications |
+| 🔎 Retrieval Systems | RAG architectures |
+| 🧩 AI Agents | Intelligent workflows |
+| 🗂️ Vector Databases | Semantic search |
+| ⚡ AI Automation | Automated pipelines |
+| ☁️ Cloud AI | Scalable AI deployment |
+
+---
+
+## ⚙️ MY ENGINEERING MINDSET
 
 ```text
-IDEA
-  ↓
-DATA
-  ↓
-MODEL
-  ↓
-API
-  ↓
-PRODUCT
-  ↓
-REAL-WORLD IMPACT
+        CURIOSITY
+            ↓
+       UNDERSTAND
+            ↓
+       EXPLORE DATA
+            ↓
+      BUILD MODELS
+            ↓
+      DEVELOP APIs
+            ↓
+        DEPLOY AI
+            ↓
+     CREATE IMPACT
 ```
 
-I focus on turning machine-learning concepts into **usable software**, not just notebooks and experiments.
+> *"Great engineering isn't about writing more code. It's about creating more value with every line of code."*
 
 ---
 
-# 🧪 HOW I BUILD
-
-```text
-Explore → Understand → Prototype → Evaluate → Improve → Deploy
-```
-
-**Clean data.  
-Understand the problem.  
-Measure the model.  
-Build the product.  
-Iterate.**
-
----
-
-## 🌐 CONNECT
+## 🌐 LET'S CONNECT
 
 <div align="center">
 
 **Vishnuvaradhan M**
 
-AI/ML · GenAI · Computer Vision · Data · Software
+AI & Machine Learning Engineer | GenAI | Computer Vision
 
-[ LinkedIn ] · [ Portfolio ] · [ GitHub ]
+📧 varadhanvishnu613@gmail.com
 
-<br>
+📍 Chennai, Tamil Nadu, India
 
-### `Always learning. Always building.`
+[LinkedIn](https://linkedin.com/in/mvishnuvaradhan) · [GitHub](https://github.com/Vishnu-Varadhan-M) · [Portfolio](https://v0-3-d-portfolio-website-bice-iota.vercel.app/)
+
+### ✨ DREAM BIG. BUILD SMART. CREATE IMPACT.
+
+*Always learning. Always building. Always evolving.*
 
 </div>
